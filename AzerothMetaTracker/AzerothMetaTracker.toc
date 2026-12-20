@@ -1,0 +1,8 @@
+## Interface: 16001, 16002, 16000, 11505, 11504
+## Title: |cfff5c451Azeroth Meta|r Tracker
+## Notes: Lightweight solo farm G/hr, empirical mob drop rate, and 5/hr instance-cap tracker for azerothmeta.com
+## Author: Azeroth Meta
+## Version: 0.1.0
+## SavedVariables: AzerothMetaTrackerDB
+
+AzerothMetaTracker.lua
